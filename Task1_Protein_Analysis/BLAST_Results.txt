@@ -1,0 +1,19 @@
+TASK 1: PROTEIN BLAST ANALYSIS
+
+Protein: Hemoglobin subunit beta
+Gene: HBB
+Organism: Homo sapiens
+UniProt Accession: P68871
+Query length: 147 amino acids
+
+Tool: NCBI BLASTp
+Database: Non-redundant protein sequences (nr)
+
+Conserved domain: Hb-beta-like
+Superfamily: Globin-like
+
+BLAST analysis was performed to identify
+similar protein sequences.
+
+Detailed sequence identity and E-values
+will be recorded from the BLAST descriptions.
